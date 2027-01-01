@@ -1,0 +1,24 @@
+{
+  "name": "library-management-api",
+  "version": "1.0.0",
+  "description": "REST API for books and library members using Express and MongoDB",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node scripts/test-postman.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "mongoose": "^8.24.15"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.4.3",
+    "newman": "^6.2.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
